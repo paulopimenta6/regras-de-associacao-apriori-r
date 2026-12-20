@@ -1,0 +1,10 @@
+Pão, Manteiga, Café
+Pão, Leite
+Pão, Manteiga, Café, Leite
+Pão, Manteiga
+Leite, Café
+Pão, Café
+Pão, Manteiga, Leite
+Pão, Manteiga
+Leite
+Pão, Café

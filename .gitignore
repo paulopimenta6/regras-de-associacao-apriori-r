@@ -1,0 +1,9 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+Rplots.pdf
+
+# Cópia local do artigo. O README aponta para a publicação da VLDB.
+/article/Apriori.PDF
